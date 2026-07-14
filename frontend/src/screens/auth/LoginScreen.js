@@ -9,6 +9,7 @@ import {
   Platform,
   Alert,
   TouchableOpacity,
+  Image,
 } from "react-native";
 import { useAuth, getErrorMessage } from "../../context/AuthContext";
 import Input from "../../components/Input";
@@ -41,6 +42,9 @@ const LoginScreen = ({ navigation }) => {
     <SafeAreaView style={styles.container}>
       <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1 }}>
         <ScrollView style={{ flex: 1 }} contentContainerStyle={styles.scroll} keyboardShouldPersistTaps="handled">
+          <View style={styles.logoContainer}>
+            <Image source={require('../../../assets/icon.png')} style={styles.logo} resizeMode="contain" />
+          </View>
           <Text style={styles.title}>Welcome back</Text>
           <Text style={styles.subtitle}>Log in to continue to your dashboard</Text>
 
@@ -73,7 +77,9 @@ const LoginScreen = ({ navigation }) => {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: colors.background, marginTop: 40 },
-  scroll: { padding: 24, paddingTop: 80, paddingBottom: 40, flexGrow: 1 },
+  scroll: { padding: 24, paddingTop: 60, paddingBottom: 40, flexGrow: 1 },
+  logoContainer: { alignItems: "center", marginBottom: 30 },
+  logo: { width: 80, height: 80, borderRadius: 16 },
   title: { fontSize: 26, fontWeight: "800", color: colors.text },
   subtitle: { fontSize: 14, color: colors.textMuted, marginTop: 6, marginBottom: 28 },
   linkWrap: { marginTop: 20, alignItems: "center" },

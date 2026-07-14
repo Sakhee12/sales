@@ -9,7 +9,7 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
  * - Android emulator can use "http://10.0.2.2:5000/api" to reach your host machine.
  * - Once deployed, replace with your production backend URL.
  */
-export const BASE_URL = "http://192.168.1.28:5000/api";
+export const BASE_URL = "https://sales-azcd.onrender.com/api";
 
 const api = axios.create({
   baseURL: BASE_URL,
