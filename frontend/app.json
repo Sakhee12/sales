@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Sales Manager",
+    "slug": "sales-management-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1E3A8A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sakhee.salesmanager"
+    },
+    "android": {
+      "package": "com.sakhee.salesmanager",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E3A8A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
